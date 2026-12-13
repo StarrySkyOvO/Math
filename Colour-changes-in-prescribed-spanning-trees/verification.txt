@@ -1,0 +1,78 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+
+TreeBounds.lean  SHA256 904e9130c83ec03ef341bfba1a7b49e915c04e2c9b36143dc5c65356dd6aa642
+'TreeBounds.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TreeBounds.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TreeBounds.linear_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Digits.lean  SHA256 bbfd83fa958549ae8251fac425c2d3a62502a532e9206518b2d7899a8b917a25
+'Digits.Sparse.of_list' depends on axioms: [propext]
+'Digits.third_bound' depends on axioms: [propext, Quot.sound]
+'Digits.scaled_bound' depends on axioms: [propext, Quot.sound]
+'Digits.sum_errors' depends on axioms: [propext, Quot.sound]
+'Digits.correction_bound' depends on axioms: [propext, Quot.sound]
+'Digits.root_bound' depends on axioms: [propext, Quot.sound]
+'Subcubic.odd_order' depends on axioms: [propext, Quot.sound]
+'Subcubic.even_order' depends on axioms: [propext, Quot.sound]
+'Subcubic.has_shape' depends on axioms: [propext, Quot.sound]
+'Subcubic.decompose' depends on axioms: [propext, Quot.sound]
+'Subcubic.virtual_ok' depends on axioms: [propext]
+'Subcubic.obstruction' depends on axioms: [propext, Quot.sound]
+
+Expansion.lean  SHA256 ec3d7ab3f08d47d2bebf0acb72bd4efea30b814c33f49d461980eb549cd37106
+'Expansion.choose_centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Expansion.choose_adaptive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Expansion.hall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Expansion.choose_with_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BranchCost.lean  SHA256 626456634f3a1c86b1ede0fc1b4776687a9463900c4b126f5c8a723153a9e1ef
+'BranchCost.coefficient' depends on axioms: [propext, Quot.sound]
+'BranchCost.centre_count' depends on axioms: [propext, Quot.sound]
+'BranchCost.residual_cost' depends on axioms: [propext, Quot.sound]
+'BranchCost.single_centre' depends on axioms: [propext, Quot.sound]
+
+Assembly.lean  SHA256 887e44d941645f9745cbd5dddbd84bb709d1cdb7ba304f52a0d36ed5d3610171
+'Assembly.centre_step' depends on axioms: [propext, Quot.sound]
+'Assembly.accumulated' depends on axioms: [propext, Quot.sound]
+'Assembly.total_bound' depends on axioms: [propext, Quot.sound]
+
+Bridge.lean  SHA256 d93c2eeed6b81f761a11aca4a57b828df43ab7ff5a91870768a964b55cec4546
+'Bridge.full_binary' depends on axioms: [propext]
+'Bridge.full_size' depends on axioms: [propext, Quot.sound]
+'Bridge.in_cut' depends on axioms: [propext, Quot.sound]
+'Bridge.binary_witness' depends on axioms: [propext, Quot.sound]
+'Bridge.binary_bound' depends on axioms: [propext, Quot.sound]
+
+Greedy.lean  SHA256 78c0e55272aebe2c4a1659d1b2ccc19df103c5c7eb150894924522360ddee626
+'Dense.dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Embed.rooted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Embed.embed_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Embed.embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitTree.split_tree' depends on axioms: [propext, Quot.sound]
+
+LogBounds.lean  SHA256 be3b7ca42922fa4532a8e6c1df6d47a5a467c340a43a6ccce9cfbf6a16c9da79
+'LogBounds.bounded_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogBounds.phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogBounds.log_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogBounds.log_lower' depends on axioms: [propext, Quot.sound]
+'LogBounds.logarithmic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS  8 Lean modules rebuilt, 41 axiom reports checked.
+Python 3.14.3
+check_cuts.py  SHA256 063809a93386bfbef3b9ad49985f0135ccbd765f8e963f3d3b77cde92fd026b9
+PASS  All part sizes, both families, n=1..15, direct enumeration.
+PASS  Both finite lower bounds for n=1..128.
+    n      S    minimum    maximum over cuts
+   30      5          2                    2
+   31      5          2                    2
+   62     10          2                    2
+   63     11          2                    2
+  126     21          2                    2
+  127     21          2                    2
+  254     42          3                    3
+  255     43          3                    3
+  510     85          3                    3
+  511     85          3                    3
+ 1022    170          3                    4
+ 1023    171          3                    4
+PASS  All checks completed. See README.md for the scope of verification.
