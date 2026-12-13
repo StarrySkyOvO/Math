@@ -1,0 +1,80 @@
+﻿ID,网站范围,关键词,公开网页检索情况
+C1,cnki.net / cnki.com.cn / cnki.com.tw,边染色完全图 生成树 单色树 单色划分 拉姆齐数 变色点,返回公开页面，需筛除不相关命中
+C2,cnki.net / cnki.com.cn / cnki.com.tw,"""完全图"" ""生成树"" 边染色 图论 双色 Ramsey 颜色变化",返回公开页面，需筛除不相关命中
+C3,cnki.net / cnki.com.cn / cnki.com.tw,"""单色树"" ""染色"" 完全图 划分 覆盖",返回公开页面，需筛除不相关命中
+C4,cnki.net / cnki.com.cn / cnki.com.tw,二叉树 树 边等周问题 边界峰值 等周数 图论,返回公开页面，需筛除不相关命中
+C5,公开网页,site:cnki.com.cn 单色路 边染色 完全图 单色树 生成树,本次未返回题录
+C6,公开网页,"site:cnki.net ""染色完全图"" ""单色"" 树 图论 学位论文",本次未返回题录
+C7,公开网页,"site:cnki.net 图论 ""生成树"" 正常染色 边着色树 彩虹生成树",返回公开页面，需筛除不相关命中
+C8,cnki.net / cnki.com.cn / cnki.com.tw,"""spanning trees"" ""edge-colored"" complete graphs monochromatic Ramsey trees China",本次未返回题录
+C9,公开网页,"中国知网 双色完全图 ""颜色变化"" ""生成树"" 树的Ramsey数 单色子图 颜色转换",返回公开页面，需筛除不相关命中
+C10,cnki.net,"""树"" ""Ramsey数"" 森林 树 轮 完全图 图论",返回公开页面，需筛除不相关命中
+C11,cnki.net,"""单色"" ""完全图"" Ramsey 同色 路 图 着色",本次未返回题录
+C12,cnki.net,"""彩虹树"" 彩虹生成树 异色生成树 边染色",返回公开页面，需筛除不相关命中
+C13,cnki.net,"图论 ""单色"" ""子图"" 边着色 树 森林 Ramsey",返回公开页面，需筛除不相关命中
+C14,cnki.net,树的拉姆齐数 树与圈 Ramsey数 齐次子图,返回公开页面，需筛除不相关命中
+C15,cnki.net,"""边染色图"" 异色路 正常染色路 彩虹匹配 交替路",返回公开页面，需筛除不相关命中
+C16,cnki.net,"""多色Ramsey数"" 树 完全图 路 单色",返回公开页面，需筛除不相关命中
+C17,cnki.net,"边着色图 ""异色生成树"" OR ""彩虹生成树"" OR ""正常着色生成树""",返回公开页面，需筛除不相关命中
+C18,cnki.net,"""完全图"" ""单色路"" OR ""单色圈"" OR ""单色子图""",本次未返回题录
+C19,cnki.net / cnki.com.cn,"""树"" ""边等周"" 图论 图的等周数 等周峰值",返回公开页面，需筛除不相关命中
+E1,sciencedirect.com,"""colour changes"" Ramsey problem ""trees"" paths complete graphs vertex monochromatic 2607.03243",返回公开页面，需筛除不相关命中
+E2,sciencedirect.com,"""prescribed"" ""spanning trees"" edge coloured complete graphs few colors discrepancy two colour complete graphs",返回公开页面，需筛除不相关命中
+E3,sciencedirect.com,"""monochromatic spanning trees"" prescribed tree two-coloring complete graphs tree cover partitions",返回公开页面，需筛除不相关命中
+E4,sciencedirect.com,"""properly colored spanning trees"" given tree complete graph monochromatic triangle",返回公开页面，需筛除不相关命中
+E5,sciencedirect.com,"""color changes"" tree cost arborescence minimum reload changeover spanning tree cost graph colors",返回公开页面，需筛除不相关命中
+E6,sciencedirect.com,"""colour changes"" ""tree"" edge colouring complete graph Ramsey bounded degree subgraph partitions switch",返回公开页面，需筛除不相关命中
+E7,sciencedirect.com,"""isoperimetric"" binary trees complete trees edge boundary isoperimetric peak",返回公开页面，需筛除不相关命中
+E8,sciencedirect.com,"""color changes"" ""Ramsey"" path cycle edge colored complete graph monochromatic bounded number of changes",返回公开页面，需筛除不相关命中
+E9,scopus.com / scopus.com.br,spanning trees Ramsey colour changes complete graphs bounded maximum degree Allen combinatorics tree cover,返回公开页面，需筛除不相关命中
+E10,sciencedirect.com,"""two-colored complete graphs"" monochromatic copies prescribed trees ""monochromatic trees"" spanning maximum degree unbalanced Ramsey tree",本次未返回题录
+E11,sciencedirect.com,"""n/12"" monochromatic graph two-colored complete graph ""spanning tree"" isomorphic prescribed tree Ramsey monochromatic subgraph",返回公开页面，需筛除不相关命中
+A1,wanfangdata.com.cn / wanfangdata.com,"""边染色图"" ""生成树"" Ramsey 单色树 彩虹生成树",本次未返回题录
+A2,wanfangdata.com.cn,"""完全图"" ""边着色"" Ramsey数 图论 树",本次未返回题录
+A3,cqvip.com,生成树 染色完全图 单色子图 异色生成树 Ramsey树,返回公开页面，需筛除不相关命中
+A4,cqvip.com,"""Ramsey数"" ""完全图"" 树",本次未返回题录
+A5,sinoemedu.com / xueshu.baidu.com,"""树"" ""染色完全图"" 单色子图 彩虹生成树",本次未返回题录
+A6,airitilibrary.com / ndltd.ncl.edu.tw / etd.lib.nycu.edu.tw,"""生成樹"" 邊著色圖 單色樹 完全圖 Ramsey 有色約束",返回公开页面，需筛除不相关命中
+A7,mathscinet.ams.org / zbmath.org / dblp.org / dblp.uni-trier.de,"""spanning trees"" monochromatic trees prescribed complete graphs color changes ramsey",部分站点受限
+A8,semanticscholar.org / openalex.org / core.ac.uk / explore.openaire.eu,"""spanning tree"" ""colour changes"" Ramsey monochromatic bounded degree tree colour transition cost",本次未返回题录
+A9,公开网页,"""边着色图的划分及子图存在性研究"" 杨悦 树 单色划分",返回公开页面，需筛除不相关命中
+A10,公开网页,"""杨悦"" 西北工业大学 边着色图 ""单色"" 学位论文 2026 完全图 子图",返回公开页面，需筛除不相关命中
+A11,公开网页,"""On Ramsey-type problems for paths and cycles with few colour changes"" ""trees"" 2026 answers trees Ramsey Allen colour 2607.03243 κ2(T)",返回公开页面，需筛除不相关命中
+A12,公开网页,"""树"" ""单色树"" ""完全图"" 边染色 生成树 单色树划分 论文 万方 树 图论",返回公开页面，需筛除不相关命中
+A13,cnki.net,"""树"" ""Ramsey"" ""单色"" 边图 路 完全图 分拆",本次未返回题录
+A14,cnki.net,"""Ramsey"" ""树"" 圈 图的拉姆齐数 完全二部图",返回公开页面，需筛除不相关命中
+A15,cnki.net,"""边着色"" ""生成树"" 完全二部图 异色 单色 树 分解",本次未返回题录
+A16,cnki.net,"""完全图"" ""彩虹"" 图的彩虹连通 边染色生成树 图论",本次未返回题录
+T1,公开网页,"""完全图在圈和路分解下的彩虹生成树"" 万方 知网 维普",返回公开页面，需筛除不相关命中
+T2,公开网页,"""关于圈对完全图的多色Ramsey数"" 知网 维普 万方",返回公开页面，需筛除不相关命中
+T3,公开网页,"""边着色"" ""单色树"" 完全图 维普 知网 万方 学位论文",返回公开页面，需筛除不相关命中
+T4,公开网页,"""边染色完全图"" 子图 单色 生成树 知网 边着色完全图 图论",返回公开页面，需筛除不相关命中
+T5,公开网页,"""异色生成树"" 完全图 图论 染色 中国知网 硕士论文",返回公开页面，需筛除不相关命中
+T6,公开网页,"""单色子图"" ""完全图"" 颜色 生成树 单色完全图 分划 图论 中国知网",返回公开页面，需筛除不相关命中
+T7,cqvip.com,"""monochromatic"" ""spanning trees"" complete graphs Ramsey Discrete Mathematics",本次未返回题录
+T8,cqvip.com,"""彩虹生成树"" OR ""生成树的"" Ramsey数 染色",返回公开页面，需筛除不相关命中
+T9,wanfangdata.com.cn / wanfangdata.com / med.wanfangdata.com.cn,"""生成树"" ""边着色"" 边染色图 Ramsey数",本次未返回题录
+T10,kns.cnki.net / cdmd.cnki.com.cn / www.cnki.com.cn / cnki.com.cn,"""边着色"" 生成树  Ramsey",本次未返回题录
+T11,公开网页,"""完全图"" ""边着色图"" ""单色"" 西北工业大学 边着色图中的单色 生成树",返回公开页面，需筛除不相关命中
+T12,公开网页,"""Vertex coverings by monochromatic cycles and trees"" monochromatic tree partition graph complete",返回公开页面，需筛除不相关命中
+T13,公开网页,"""The parameterized complexity of the properly colored spanning tree problem"" Elsevier",返回公开页面，需筛除不相关命中
+T14,公开网页,"""Reload cost problems"" diameter spanning trees Wirth graph 2001",返回公开页面，需筛除不相关命中
+T15,公开网页,"""Sufficient conditions for edge-colored bipartite graphs to have rainbow and properly colored spanning trees"" 114921",返回公开页面，需筛除不相关命中
+F1,公开网页,"""边着色完全图中的单色圈和单色树"" 新疆大学学报 单色树 摘要",返回公开页面，需筛除不相关命中
+F2,公开网页,"""monochromatic cycles and monochromatic trees"" complete graphs Xinjiang 2022 partition monochromatic trees theorem",返回公开页面，需筛除不相关命中
+F3,公开网页,"""10.13568/j.cnki.651094.651316.2021.12.08.0001"" trees",返回公开页面，需筛除不相关命中
+F4,公开网页,"""The three-color Ramsey number of the 10-vertex path"" zenodo 23548858 tree Ramsey color changes Allen",返回公开页面，需筛除不相关命中
+F5,公开网页,"""Colour changes"" ""Problem 25"" trees Allen coloured 2607.03243 problem solutions graph F(n) preprints",返回公开页面，需筛除不相关命中
+F6,cnki.net / wanfangdata.com.cn / cqvip.com,"""边着色完全图中的单色圈和单色树"" OR ""边着色图的划分及子图存在性研究""",本次未返回题录
+F7,cnki.net / wanfangdata.com.cn / cqvip.com,"""Ramsey数"" 双星图 树和树 组合图论 路 完全图",返回公开页面，需筛除不相关命中
+F8,cnki.net / wanfangdata.com.cn / cqvip.com,"""生成树"" ""单色"" 边着色完全图中的单色圈和单色树 组合图论 树",返回公开页面，需筛除不相关命中
+F9,cnki.net,"""完全图"" ""单色"" ""Ramsey"" 图论 Ramsey数 Ramsey 树多色 分解",本次未返回题录
+B1,公开网页,"""Prescribed Color Patterns in Tight Hamilton Cycles and Spanning Trees"" arxiv graph",返回公开页面，需筛除不相关命中
+B2,公开网页,"""Exact vertex-isoperimetric queries on complete trees from succinct input""",返回公开页面，需筛除不相关命中
+B3,公开网页,"""monochromatic homeomorphically irreducible trees"" two edge colored complete graphs theorem",返回公开页面，需筛除不相关命中
+B4,公开网页,"""The isoperimetric peak of complete trees"" journal doi Bonato published mathematics 2026",返回公开页面，需筛除不相关命中
+B5,公开网页,"""monochromatic spanning trees and matchings in ordered complete graphs""",返回公开页面，需筛除不相关命中
+B6,公开网页,"""Monochromatic Trees with Respect to Edge Partitions"" Rödl Voigt Ryser Ramsey what is theorem",返回公开页面，需筛除不相关命中
+B7,公开网页,"""Discrepancies of spanning trees in dense graphs"" journal theorem two-coloured complete graphs discrepancy prescribed",返回公开页面，需筛除不相关命中
+B8,公开网页,"""colored spanning trees"" ""colour changes"" trees complete graphs prescribed monochromatic vertex switches spanning tree changeovers Ramsey cost branching vertices",返回公开页面，需筛除不相关命中
+B9,公开网页,"""complete graph"" ""monochromatic vertices"" edges ""Ramsey"" spanning tree few non-monochromatic vertices upper bound changes trees arXiv 2026",返回公开页面，需筛除不相关命中
